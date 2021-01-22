@@ -1,5 +1,3 @@
-# 千雪酱（Chiyuki-Bot）使用指南
-
 > これはちゆきです！よろしくお願いします！
 
 千雪是一个基于 Python asyncio、Nonebot v2 及 go-cqhttp 开发的多用途机器人。
